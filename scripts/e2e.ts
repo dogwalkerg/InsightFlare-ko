@@ -724,7 +724,8 @@ async function startTestSite(
       }
       if (
         request.method === "GET" &&
-        requestURL.pathname === "/github/repos/dogwalkerg/InsightFlare-ko/releases"
+        requestURL.pathname ===
+          "/github/repos/dogwalkerg/InsightFlare-ko/releases"
       ) {
         releaseJson(response, E2E_GITHUB_RELEASES);
         return;

@@ -32,7 +32,8 @@ const DEPLOY_ORIGIN = "https://tj.xianyuu.cv";
 const DEPLOY_UTM =
   "utm_source=insightflare_app&utm_medium=product&utm_campaign=deploy&utm_content=version_updates";
 const IS_DEMO = import.meta.env.VITE_DEMO_MODE === "1";
-const REPO_RELEASES_URL = "https://github.com/dogwalkerg/InsightFlare-ko/releases";
+const REPO_RELEASES_URL =
+  "https://github.com/dogwalkerg/InsightFlare-ko/releases";
 const CURRENT_VERSION = import.meta.env.VITE_APP_VERSION || "0.0.0";
 const CURRENT_COMMIT = import.meta.env.VITE_COMMIT_SHA || null;
 function formatCommit(hash: string | null | undefined): string {
