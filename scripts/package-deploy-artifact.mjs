@@ -23,7 +23,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const RELEASE_SCHEMA = 1;
-const GIT_REPO = "dogwalkerg/InsightFlare";
+const GIT_REPO = "dogwalkerg/InsightFlare-ko";
 const SHA_PATTERN = /^[a-f0-9]{40}$/;
 const ALLOWED_ASSET_EXTENSIONS = new Set([
   ".html",

@@ -388,7 +388,7 @@ jobs:
     if: >-
       !cancelled() && needs.gate.result == 'success' &&
       needs.deploy-artifact.result == 'success' &&
-      github.repository == 'dogwalkerg/InsightFlare' &&
+      github.repository == 'dogwalkerg/InsightFlare-ko' &&
       github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     permissions:
       contents: write

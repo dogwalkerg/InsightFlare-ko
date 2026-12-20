@@ -3,8 +3,8 @@ import type { Env } from "@/lib/edge/types";
 import { fetchGithubCompare } from "@/lib/github-releases";
 import { bad, errorResponse, jsonResponseFor } from "@/lib/response";
 
-const REPO_OWNER = "RavelloH";
-const REPO_NAME = "InsightFlare";
+const REPO_OWNER = "dogwalkerg";
+const REPO_NAME = "InsightFlare-ko";
 const REF_PATTERN = /^[0-9A-Za-z._/-]+$/;
 
 function readRef(url: URL, key: string): string {

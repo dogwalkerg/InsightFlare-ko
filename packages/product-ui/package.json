@@ -5,11 +5,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/RavelloH/InsightFlare.git",
+    "url": "git+https://github.com/dogwalkerg/InsightFlare-ko.git",
     "directory": "packages/product-ui"
   },
-  "homepage": "https://github.com/RavelloH/InsightFlare/tree/main/packages/product-ui",
-  "bugs": "https://github.com/RavelloH/InsightFlare/issues",
+  "homepage": "https://github.com/dogwalkerg/InsightFlare-ko/tree/main/packages/product-ui",
+  "bugs": "https://github.com/dogwalkerg/InsightFlare-ko/issues",
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"

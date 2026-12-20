@@ -177,7 +177,7 @@ export default defineConfig(async ({ mode }) => {
       "import.meta.env.VITE_GITHUB_RELEASES_RAW_BASE": JSON.stringify(
         e2eGithubApiBase ||
           env.VITE_GITHUB_RELEASES_RAW_BASE ||
-          "https://raw.githubusercontent.com/RavelloH/InsightFlare/main",
+          "https://raw.githubusercontent.com/dogwalkerg/InsightFlare-ko/main",
       ),
       "import.meta.env.VITE_INSIGHTFLARE_ANALYTICS_ENGINE_DISABLED":
         JSON.stringify("0"),

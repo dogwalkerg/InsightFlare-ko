@@ -263,7 +263,7 @@ export function WorkspaceOnboarding({
                 },
                 {
                   label: "GitHub",
-                  href: "https://github.com/RavelloH/InsightFlare",
+                  href: "https://github.com/dogwalkerg/InsightFlare-ko",
                   Icon: RiGithubLine,
                 },
               ].map(({ label, href, Icon }) => (

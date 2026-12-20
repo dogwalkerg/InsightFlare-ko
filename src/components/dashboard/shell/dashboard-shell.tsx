@@ -312,12 +312,12 @@ export function DashboardShell({
     },
     {
       label: workspace.github,
-      href: "https://github.com/RavelloH/InsightFlare",
+      href: "https://github.com/dogwalkerg/InsightFlare-ko",
       Icon: RiGithubLine,
     },
     {
       label: workspace.feedback,
-      href: "https://github.com/RavelloH/InsightFlare/issues/new/choose",
+      href: "https://github.com/dogwalkerg/InsightFlare-ko/issues/new/choose",
       Icon: RiFeedbackLine,
     },
   ];

@@ -20,7 +20,7 @@ export function AnalyticsEngineDeployAction({
       </p>
       <Button asChild size="default" className="w-full shrink-0 sm:w-auto">
         <a
-          href={`https://deploy.insightflare.net/${locale}?utm_source=insightflare_app&utm_medium=product&utm_campaign=deploy&utm_content=analytics_engine_setup`}
+          href={`https://tj.xianyuu.cv/${locale}?utm_source=insightflare_app&utm_medium=product&utm_campaign=deploy&utm_content=analytics_engine_setup`}
           target="_blank"
           rel="noreferrer"
         >

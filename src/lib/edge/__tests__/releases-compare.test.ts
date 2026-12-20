@@ -121,8 +121,8 @@ describe("GET /api/private/releases/compare", () => {
     expect(body.data.status).toBe("ahead");
     expect(body.data.totalCommits).toBe(5);
     expect(fetchGithubCompareMock).toHaveBeenCalledWith(
-      "RavelloH",
-      "InsightFlare",
+      "dogwalkerg",
+      "InsightFlare-ko",
       "v1.0.0",
       "v2.0.0",
     );
@@ -171,8 +171,8 @@ describe("GET /api/private/releases/compare", () => {
 
     await handleReleasesCompareRequest(request, {} as any);
     expect(fetchGithubCompareMock).toHaveBeenCalledWith(
-      "RavelloH",
-      "InsightFlare",
+      "dogwalkerg",
+      "InsightFlare-ko",
       "v1.0.0",
       "v2.0.0",
     );

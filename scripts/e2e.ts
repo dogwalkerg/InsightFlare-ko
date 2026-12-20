@@ -724,7 +724,7 @@ async function startTestSite(
       }
       if (
         request.method === "GET" &&
-        requestURL.pathname === "/github/repos/RavelloH/InsightFlare/releases"
+        requestURL.pathname === "/github/repos/dogwalkerg/InsightFlare-ko/releases"
       ) {
         releaseJson(response, E2E_GITHUB_RELEASES);
         return;
@@ -1069,7 +1069,7 @@ async function verifyTestServices(environment: Environment): Promise<void> {
       headers: { "x-insightflare-e2e-token": environment.mockControlToken },
     }),
     fetchWithTimeout(
-      `${environment.testSiteURL}/github/repos/RavelloH/InsightFlare/releases`,
+      `${environment.testSiteURL}/github/repos/dogwalkerg/InsightFlare-ko/releases`,
     ),
   ]);
 

@@ -13,7 +13,7 @@ concurrency:
 jobs:
   nightly:
     name: Publish verified exact main SHA
-    if: github.repository == 'dogwalkerg/InsightFlare' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.repository == 'dogwalkerg/InsightFlare-ko' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
