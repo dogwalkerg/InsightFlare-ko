@@ -3878,9 +3878,7 @@ function buildSpec(): OpenAPISpec {
       description: "InsightFlare API documentation",
       url: "https://github.com/dogwalkerg/InsightFlare-ko#readme",
     },
-    servers: [
-      { url: "/", description: "Current deployment" },
-    ],
+    servers: [{ url: "/", description: "Current deployment" }],
     security: [{ BearerAuth: [] }],
     tags: [
       ...apiV1TagDocs.map((tag) => ({ ...tag })),
