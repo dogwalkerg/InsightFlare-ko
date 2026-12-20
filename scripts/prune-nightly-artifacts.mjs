@@ -7,7 +7,7 @@
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 
-const REPO = "RavelloH/InsightFlare";
+const REPO = "dogwalkerg/InsightFlare";
 const SHA = /^[a-f0-9]{40}$/;
 const ARCHIVE = /^insightflare-deploy-([a-f0-9]{40})\.tar\.gz$/;
 const SIDECAR = /^insightflare-deploy-([a-f0-9]{40})\.json$/;
