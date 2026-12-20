@@ -10,16 +10,16 @@ info:
   version: 0.8.0
   contact:
     name: InsightFlare
-    url: https://github.com/ravelloh/InsightFlare
+    url: https://github.com/dogwalkerg/InsightFlare-ko
   license:
     name: MIT
-    url: https://github.com/ravelloh/InsightFlare/blob/main/LICENSE
+    url: https://github.com/dogwalkerg/InsightFlare-ko/blob/main/LICENSE
 externalDocs:
   description: InsightFlare API documentation
-  url: https://insight.ravelloh.com/docs
+  url: https://github.com/dogwalkerg/InsightFlare-ko#readme
 servers:
-  - url: https://insight.ravelloh.com
-    description: Production
+  - url: /
+    description: Current deployment
 security:
   - BearerAuth: []
 tags:

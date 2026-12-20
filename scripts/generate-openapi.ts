@@ -3421,9 +3421,9 @@ function responseExampleFor(schemaName: string | null, operationId: string) {
     }),
     TrackingScriptResponse: success({
       siteId: sampleSiteId,
-      src: "https://insight.ravelloh.com/script.js?siteId=550e8400-e29b-41d4-a716-446655440000",
+      src: "https://analytics.example.com/script.js?siteId=550e8400-e29b-41d4-a716-446655440000",
       snippet:
-        '<script async src="https://insight.ravelloh.com/script.js?siteId=550e8400-e29b-41d4-a716-446655440000"></script>',
+        '<script async src="https://analytics.example.com/script.js?siteId=550e8400-e29b-41d4-a716-446655440000"></script>',
     }),
     PrivacySettingsResponse: success({
       respectDoNotTrack: true,
@@ -3867,19 +3867,19 @@ function buildSpec(): OpenAPISpec {
       version: getAppVersion(),
       contact: {
         name: "InsightFlare",
-        url: "https://github.com/ravelloh/InsightFlare",
+        url: "https://github.com/dogwalkerg/InsightFlare-ko",
       },
       license: {
         name: "MIT",
-        url: "https://github.com/ravelloh/InsightFlare/blob/main/LICENSE",
+        url: "https://github.com/dogwalkerg/InsightFlare-ko/blob/main/LICENSE",
       },
     },
     externalDocs: {
       description: "InsightFlare API documentation",
-      url: "https://insight.ravelloh.com/docs",
+      url: "https://github.com/dogwalkerg/InsightFlare-ko#readme",
     },
     servers: [
-      { url: "https://insight.ravelloh.com", description: "Production" },
+      { url: "/", description: "Current deployment" },
     ],
     security: [{ BearerAuth: [] }],
     tags: [
