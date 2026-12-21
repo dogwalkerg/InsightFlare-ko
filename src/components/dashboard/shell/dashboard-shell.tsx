@@ -842,7 +842,7 @@ export function DashboardShell({
                 target="_blank"
                 rel="noopener noreferrer"
                 appName={messages.appName}
-                suffix={import.meta.env.VITE_DEMO_MODE === "1" ? "Demo" : "v1"}
+                suffix={import.meta.env.VITE_DEMO_MODE === "1" ? "Demo" : "v2.01"}
               />
             </SidebarHeader>
 
