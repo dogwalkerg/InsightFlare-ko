@@ -1,5 +1,18 @@
 [
   {
+    "tagName": "v0.9.0",
+    "name": "Release v0.9.0",
+    "htmlUrl": "https://github.com/dogwalkerg/InsightFlare-ko/releases/tag/v0.9.0",
+    "changelogPath": "changelog/v0.9.0.md",
+    "publishedAt": "2026-12-21T12:28:36+08:00",
+    "createdAt": "2026-12-21T12:28:36+08:00",
+    "updatedAt": "2026-12-21T12:28:36+08:00",
+    "targetCommitish": "a905e0d2b9da2fc6d0326b0505c8d9c46d8a45e8",
+    "authorLogin": "dogwalkerg",
+    "draft": false,
+    "prerelease": false
+  },
+  {
     "tagName": "v0.8.0",
     "name": "Release v0.8.0",
     "htmlUrl": "https://github.com/dogwalkerg/InsightFlare-ko/releases/tag/v0.8.0",
