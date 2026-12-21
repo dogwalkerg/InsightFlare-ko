@@ -201,7 +201,7 @@ export async function mcp(
   const handler = createMcpHandler(
     () => {
       const server = new McpServer(
-        { name: "InsightFlare", version: "0.8.0" },
+        { name: "InsightFlare", version: "0.9.0" },
         {
           capabilities: { tools: {} },
           instructions:
