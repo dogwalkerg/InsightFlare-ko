@@ -28,7 +28,7 @@ import {
 } from "@/lib/release-index";
 import Link from "@/lib/router";
 import { cn } from "@/lib/utils";
-const DEPLOY_ORIGIN = "https://tj.xianyuu.cv";
+const DEPLOY_ORIGIN = "https://install.pdds.ccwu.cc";
 const DEPLOY_UTM =
   "utm_source=insightflare_app&utm_medium=product&utm_campaign=deploy&utm_content=version_updates";
 const IS_DEMO = import.meta.env.VITE_DEMO_MODE === "1";
